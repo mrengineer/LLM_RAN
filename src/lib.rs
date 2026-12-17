@@ -28,3 +28,5 @@ mod tests {
         assert_eq!(sim.state(), State::Stopped);
     }
 }
+
+pub mod equipment;
